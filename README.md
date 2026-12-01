@@ -1,6 +1,6 @@
 # ripenv
 
-**ripenv** is a comprehensive, military-grade solution for managing encrypted environment files and API secrets across development teams. Built with a security-first approach, ripenv addresses the critical challenge of secret management in modern software development workflows.
+**ripenv** is a comprehensive, solution for managing encrypted environment files and API secrets across development teams. Built with a security-first approach, ripenv addresses the critical challenge of secret management in modern software development workflows.
 
 ## 🚨 The Critical Need for Secret Management
 
